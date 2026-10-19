@@ -15,8 +15,6 @@ The Observatory reads each company's published safety framework claim by claim a
 
 A depiction of addressed / partially addressed / not addressed on the crosswalk is a reading of what a published document says. It is not a compliance judgment nor a judgment about the company.
 
-**Correction, 29 September 2026.** The Public transparency (Measure 10.2) and External evaluators (Appendix 3.5) columns previously counted only claims specific to biology, which showed no framework addressing either. Following mentor review, both are now read across the whole document, as Measures 8.1 and 1.3 already were. The printed poster shows the earlier version.
-
 ## Status
 
 Working dataset v0.7.6 (25 September 2026). The coded dataset, codebook and version history will be released here with a DOI at v0.8.0, the first frozen version. Numbers on the web page may change before then.
@@ -45,6 +43,10 @@ The dataset, codebook, scripts and coder tools aligned with the current codebook
 ## Citing
 
 Use the "Cite this repository" button on GitHub, or see [`CITATION.cff`](CITATION.cff). A DOI will be added at v0.8.0.
+
+## Corrections log
+
+- **29 September 2026.** The Public transparency (Measure 10.2) and External evaluators (Appendix 3.5) columns previously counted only claims specific to biology, which showed no framework addressing either. Following mentor review, both are now read across the whole document, as Measures 8.1 and 1.3 already were. The printed poster shows the earlier version.
 
 ## Corrections and contact
 
