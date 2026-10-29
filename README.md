@@ -48,6 +48,8 @@ Use the "Cite this repository" button on GitHub, or see [`CITATION.cff`](CITATIO
 
 - **29 September 2026.** The Public transparency (Measure 10.2) and External evaluators (Appendix 3.5) columns previously counted only claims specific to biology, which showed no framework addressing either. Following mentor review, both are now read across the whole document, as Measures 8.1 and 1.3 already were. The printed poster shows the earlier version.
 
+- **28 October 2026.** External evaluators (Appendix 3.5) is now scored on what Appendix 3.5 asks: partial where a framework requires independent external evaluation, not addressed where it says only that it may use outside evaluators. The earlier rule also required a commitment to publish the evaluation, a condition that sits outside Appendix 3.5 and is already scored under Measure 10.2. Microsoft's framework moves to partial and Anthropic's Responsible Scaling Policy to not addressed. No coded record changed.
+
 ## Corrections and contact
 
 Found an error in a coding or a quotation? Please open a [GitHub issue](https://github.com/MirandaS88/CBRN-Observatory/issues) with the framework, the section and what you think is wrong. For anything else: [LinkedIn](https://www.linkedin.com/in/miranda-smith-ab615a39/). ORCID: [0009-0001-5193-2516](https://orcid.org/0009-0001-5193-2516).
