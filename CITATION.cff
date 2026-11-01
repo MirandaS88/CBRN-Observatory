@@ -5,8 +5,8 @@ type: dataset
 authors:
   - family-names: Smith
     given-names: Miranda
-version: "0.7.6"
-date-released: "2026-09-25"
+version: "0.7.8"
+date-released: "2026-10-25"
 url: "https://mirandas88.github.io/CBRN-Observatory/"
 repository-code: "https://github.com/MirandaS88/CBRN-Observatory"
 license: CC-BY-4.0

@@ -8,16 +8,16 @@ The Observatory reads each company's published safety framework claim by claim a
 
 ## What the crosswalk shows
 
-- 52 of 67 bio-relevant claims name biology without saying anything specific about it.
-- 28 of 67 treat the four CBRN domains as one undivided block, more than any other grouping.
+- 54 of 69 bio-relevant claims contain nothing about biology beyond the word itself.
+- 28 of 69 treat the four CBRN domains as one undivided block.
 - Nine of twelve frameworks set a biological capability threshold.
-- Ten of twelve commit to publishing evaluation results, in general terms; none says anything specific about biology. Only Anthropic's Responsible Scaling Policy commits both to outside evaluation and to publishing it, and no framework sets out access terms for outside evaluators.
+- Ten of twelve commit to publishing evaluation results, in general terms; none commits to publishing what its biological assessments find. Only Microsoft's framework requires outside evaluation, and no framework says whether evaluators can test the model with its safeguards removed.
 
 A depiction of addressed / partially addressed / not addressed on the crosswalk is a reading of what a published document says. It is not a compliance judgment nor a judgment about the company.
 
 ## Status
 
-Working dataset v0.7.6 (25 September 2026). The coded dataset, codebook and version history will be released here with a DOI at v0.8.0, the first frozen version. Numbers on the web page may change before then.
+Working dataset v0.7.8 (25 October 2026); current framework versions only (Meta's Superintelligence Scaling Framework v2.1 replaced its Advanced AI Scaling Framework in October 2026). The coded dataset, codebook and version history will be released here with a DOI at v0.8.0, the first frozen version. Numbers on the web page may change before then.
 
 ## What is in this repository
 
@@ -49,6 +49,8 @@ Use the "Cite this repository" button on GitHub, or see [`CITATION.cff`](CITATIO
 - **29 September 2026.** The Public transparency (Measure 10.2) and External evaluators (Appendix 3.5) columns previously counted only claims specific to biology, which showed no framework addressing either. Following mentor review, both are now read across the whole document, as Measures 8.1 and 1.3 already were. The printed poster shows the earlier version.
 
 - **28 October 2026.** External evaluators (Appendix 3.5) is now scored on what Appendix 3.5 asks: partial where a framework requires independent external evaluation, not addressed where it says only that it may use outside evaluators. The earlier rule also required a commitment to publish the evaluation, a condition that sits outside Appendix 3.5 and is already scored under Measure 10.2. Microsoft's framework moves to partial and Anthropic's Responsible Scaling Policy to not addressed. No coded record changed.
+
+- **1 November 2026.** Page rebuilt from dataset v0.7.8: Meta's v2.1 framework replaces v2, figures updated (69 bio-relevant claims in current frameworks), and the crosswalk columns are retitled as what the Code asks for and grouped "Across the framework" and "For biological risk".
 
 ## Corrections and contact
 
