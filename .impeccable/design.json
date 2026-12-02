@@ -1,0 +1,541 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T18:25:22+00:00",
+  "title": "Design System: Frontier AI-C(B)RN Commitments Observatory",
+  "extensions": {
+    "colorMeta": {
+      "water-surface": {
+        "role": "neutral",
+        "displayName": "Surface Water",
+        "canonical": "#173A57",
+        "tonalRamp": [
+          "#050E1B",
+          "#071425",
+          "#0A1C30",
+          "#0E263D",
+          "#12304A",
+          "#173A57",
+          "#1D4566",
+          "#2B4663"
+        ]
+      },
+      "water-1": {
+        "role": "neutral",
+        "displayName": "Water 1",
+        "canonical": "#12304A",
+        "tonalRamp": [
+          "#050E1B",
+          "#071425",
+          "#0A1C30",
+          "#0E263D",
+          "#12304A",
+          "#173A57",
+          "#1D4566",
+          "#2B4663"
+        ]
+      },
+      "water-2": {
+        "role": "neutral",
+        "displayName": "Water 2",
+        "canonical": "#0E263D",
+        "tonalRamp": [
+          "#050E1B",
+          "#071425",
+          "#0A1C30",
+          "#0E263D",
+          "#12304A",
+          "#173A57",
+          "#1D4566",
+          "#2B4663"
+        ]
+      },
+      "water-3": {
+        "role": "neutral",
+        "displayName": "Water 3",
+        "canonical": "#0A1C30",
+        "tonalRamp": [
+          "#050E1B",
+          "#071425",
+          "#0A1C30",
+          "#0E263D",
+          "#12304A",
+          "#173A57",
+          "#1D4566",
+          "#2B4663"
+        ]
+      },
+      "water-4": {
+        "role": "neutral",
+        "displayName": "Water 4",
+        "canonical": "#071425",
+        "tonalRamp": [
+          "#050E1B",
+          "#071425",
+          "#0A1C30",
+          "#0E263D",
+          "#12304A",
+          "#173A57",
+          "#1D4566",
+          "#2B4663"
+        ]
+      },
+      "water-abyss": {
+        "role": "neutral",
+        "displayName": "Abyss",
+        "canonical": "#050E1B",
+        "tonalRamp": [
+          "#050E1B",
+          "#071425",
+          "#0A1C30",
+          "#0E263D",
+          "#12304A",
+          "#173A57",
+          "#1D4566",
+          "#2B4663"
+        ]
+      },
+      "water-rule": {
+        "role": "neutral",
+        "displayName": "Water Rule",
+        "canonical": "#2B4663",
+        "tonalRamp": [
+          "#1E262F",
+          "#2E3F51",
+          "#3C5876",
+          "#4A76A5",
+          "#7698BC",
+          "#A6B9CE",
+          "#D0D8E1",
+          "#F0F2F5"
+        ]
+      },
+      "water-rule-dim": {
+        "role": "neutral",
+        "displayName": "Dim Water Rule",
+        "canonical": "#1E3550",
+        "tonalRamp": [
+          "#1C2530",
+          "#2B3E54",
+          "#38577B",
+          "#4374AC",
+          "#7096C2",
+          "#A3B8D1",
+          "#CFD8E3",
+          "#F0F2F5"
+        ]
+      },
+      "water-rule-dash": {
+        "role": "neutral",
+        "displayName": "Dashed Water Rule",
+        "canonical": "#3A5878",
+        "tonalRamp": [
+          "#1F262E",
+          "#303F4F",
+          "#405873",
+          "#5077A0",
+          "#7A98B8",
+          "#A9BACC",
+          "#D1D9E0",
+          "#F0F2F4"
+        ]
+      },
+      "snow": {
+        "role": "neutral",
+        "displayName": "Snow",
+        "canonical": "#F2F5F8",
+        "tonalRamp": [
+          "#20262D",
+          "#32404D",
+          "#43596F",
+          "#55789B",
+          "#7E99B4",
+          "#ABBAC9",
+          "#D2D9DF",
+          "#F0F2F4"
+        ]
+      },
+      "chalk": {
+        "role": "neutral",
+        "displayName": "Chalk",
+        "canonical": "#C3D0DC",
+        "tonalRamp": [
+          "#20262C",
+          "#34404B",
+          "#465A6D",
+          "#597996",
+          "#819AB1",
+          "#ADBBC7",
+          "#D3D9DF",
+          "#F1F2F4"
+        ]
+      },
+      "chalk-dim": {
+        "role": "neutral",
+        "displayName": "Dim Chalk",
+        "canonical": "#9FB2C4",
+        "tonalRamp": [
+          "#21262C",
+          "#35404A",
+          "#485A6B",
+          "#5C7993",
+          "#849AAE",
+          "#AEBAC6",
+          "#D3D9DE",
+          "#F1F2F4"
+        ]
+      },
+      "thermocline": {
+        "role": "primary",
+        "displayName": "Thermocline Cyan",
+        "canonical": "#23D6E6",
+        "tonalRamp": [
+          "#153538",
+          "#1C5D63",
+          "#1F8A93",
+          "#1CC5D4",
+          "#52D5E0",
+          "#92DBE2",
+          "#C7E8EA",
+          "#EEF6F7"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#F1F5F8",
+        "tonalRamp": [
+          "#1F272E",
+          "#31424F",
+          "#415D72",
+          "#517D9E",
+          "#7B9DB7",
+          "#AABDCB",
+          "#D1DAE0",
+          "#F0F3F4"
+        ]
+      },
+      "paper-shade": {
+        "role": "neutral",
+        "displayName": "Paper Shade",
+        "canonical": "#E3EAF0",
+        "tonalRamp": [
+          "#20272D",
+          "#32414D",
+          "#435B6F",
+          "#557B9B",
+          "#7E9BB4",
+          "#ABBBC9",
+          "#D2D9DF",
+          "#F0F2F4"
+        ]
+      },
+      "paper-rule": {
+        "role": "neutral",
+        "displayName": "Paper Rule",
+        "canonical": "#C5D1DB",
+        "tonalRamp": [
+          "#21272B",
+          "#35414A",
+          "#485B6A",
+          "#5D7A93",
+          "#849BAE",
+          "#AEBBC6",
+          "#D4D9DE",
+          "#F1F2F4"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#0A1626",
+        "tonalRamp": [
+          "#192433",
+          "#263C5A",
+          "#2F5384",
+          "#346EBB",
+          "#6592CD",
+          "#9DB6D7",
+          "#CCD7E6",
+          "#EFF2F6"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink 2",
+        "canonical": "#38485C",
+        "tonalRamp": [
+          "#21262C",
+          "#353F4B",
+          "#47576B",
+          "#5C7594",
+          "#8397AF",
+          "#AEB9C6",
+          "#D3D8DE",
+          "#F1F2F4"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink 3",
+        "canonical": "#56677A",
+        "tonalRamp": [
+          "#22262A",
+          "#383F47",
+          "#4D5966",
+          "#64778C",
+          "#8998A9",
+          "#B2BAC3",
+          "#D5D9DD",
+          "#F1F2F3"
+        ]
+      },
+      "mark-open": {
+        "role": "neutral",
+        "displayName": "Open Mark Grey",
+        "canonical": "#5B6B7D",
+        "tonalRamp": [
+          "#23262A",
+          "#393F47",
+          "#4E5965",
+          "#66778A",
+          "#8B98A7",
+          "#B2BAC2",
+          "#D5D9DC",
+          "#F1F2F3"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page title only, on paper in the Surface section."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "One section opener h2 per section, on the frame."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Panel and list headings."
+      },
+      "gloss": {
+        "displayName": "Gloss",
+        "purpose": "Plain one-line gloss under the page title."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All prose; paper text capped at 35rem."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Section ledes in Chalk on the frame."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Secondary prose, frame notes, table cells, controls."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Captions, meta lines, citation lines, legends, rail subtitles."
+      },
+      "count": {
+        "displayName": "Count",
+        "purpose": "Headline counts and band totals in Martian Mono."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Depth labels, rail stops, claim IDs, references, dates, chips."
+      }
+    },
+    "shadows": [
+      {
+        "name": "paper-float",
+        "value": "0 18px 40px -18px rgba(0,0,0,.55)",
+        "purpose": "Paper panels and the crosswalk on the frame; the only lifted material."
+      },
+      {
+        "name": "current-stop-halo",
+        "value": "0 0 0 4px rgba(242,245,248,.14)",
+        "purpose": "Active dive-profile stop."
+      },
+      {
+        "name": "deep-glow",
+        "value": "0 0 0 2px rgba(242,245,248,.18)",
+        "purpose": "Filled deep squares on the dark gauge."
+      }
+    ],
+    "motion": [
+      {
+        "name": "stop-transition",
+        "value": "background .3s, border-color .3s, box-shadow .3s",
+        "purpose": "Rail stop becoming current."
+      },
+      {
+        "name": "disclosure-chevron",
+        "value": "transform .25s",
+        "purpose": "Framework profile chevron rotating on open."
+      },
+      {
+        "name": "scroll",
+        "value": "scroll-behavior: smooth; scroll-padding-top: 4.5rem",
+        "purpose": "Anchor jumps clear the sticky masthead."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transitions and animations off, scroll auto",
+        "purpose": "prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "1100px"
+      },
+      {
+        "name": "depth-bar",
+        "value": "860px"
+      },
+      {
+        "name": "card-crosswalk",
+        "value": "700px"
+      },
+      {
+        "name": "phone",
+        "value": "520px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Ghost Button (frame)",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Quiet action on the water frame, such as resetting crosswalk filters.",
+      "html": "<div class=\"ds-frame\"><button class=\"ds-btn\">Copy link to this view</button></div>",
+      "css": ".ds-frame{background:var(--w4,#071425);padding:16px}.ds-btn{font-family:var(--sans);font-size:.92rem;min-height:2.5rem;padding:.45rem .9rem;border-radius:3px;cursor:pointer;border:1px solid var(--chalk,#C3D0DC);background:transparent;color:var(--snow,#F2F5F8)}.ds-btn:hover{background:rgba(255,255,255,.08)}.ds-btn:focus-visible{outline:2px solid var(--snow,#F2F5F8);outline-offset:3px}"
+    },
+    {
+      "name": "Ghost Button (paper)",
+      "kind": "button",
+      "refersTo": "button-ghost-paper",
+      "description": "Quiet action inside a paper panel, such as copying the citation.",
+      "html": "<div class=\"ds-paper\"><button class=\"ds-btn-p\">Copy citation</button></div>",
+      "css": ".ds-paper{background:var(--paper,#F1F5F8);padding:16px;border-radius:3px}.ds-btn-p{font-family:var(--sans);font-size:.92rem;min-height:2.5rem;padding:.45rem .9rem;border-radius:3px;cursor:pointer;border:1px solid var(--ink-2,#38485C);background:transparent;color:var(--ink,#0A1626)}.ds-btn-p:hover{background:var(--paper-2,#E3EAF0)}.ds-btn-p:focus-visible{outline:2px solid var(--ink,#0A1626);outline-offset:3px}"
+    },
+    {
+      "name": "Filter Select",
+      "kind": "input",
+      "refersTo": "select",
+      "description": "Crosswalk filter and sort control: paper field on the frame with a drawn chevron.",
+      "html": "<div class=\"ds-frame\"><label class=\"ds-lbl\">Sort by<select class=\"ds-sel\"><option>As published</option><option>Most addressed</option></select></label></div>",
+      "css": ".ds-frame{background:var(--w4,#071425);padding:16px}.ds-lbl{display:grid;gap:.35rem;font-family:var(--sans);font-size:.85rem;color:var(--chalk,#C3D0DC)}.ds-sel{font:inherit;font-size:.95rem;color:var(--ink,#0A1626);background-color:var(--paper,#F1F5F8);border:1px solid var(--chalk-2,#9FB2C4);border-radius:3px;padding:.45rem 2rem .45rem .65rem;min-height:2.5rem;appearance:none;background-image:linear-gradient(45deg,transparent 50%,#0A1626 50%),linear-gradient(135deg,#0A1626 50%,transparent 50%);background-position:calc(100% - 15px) 55%,calc(100% - 10px) 55%;background-size:5px 5px;background-repeat:no-repeat}.ds-sel:focus-visible{outline:2px solid var(--snow,#F2F5F8);outline-offset:3px}"
+    },
+    {
+      "name": "Masthead",
+      "kind": "nav",
+      "refersTo": "masthead",
+      "description": "Sticky slim masthead: house name, mono dataset version, Cite and Report an error.",
+      "html": "<header class=\"ds-mast\"><a class=\"ds-house\" href=\"#\">Frontier AI-C(B)RN Commitments Observatory</a><span class=\"ds-ver\">Dataset v0.7.8</span><nav><a href=\"#\">Cite</a><a href=\"#\">Report an error</a></nav></header>",
+      "css": ".ds-mast{display:flex;align-items:center;gap:1.5rem;height:3.5rem;padding:0 1.5rem;background:rgba(5,14,27,.94);border-bottom:1px solid #1E3550;font-family:var(--sans);font-size:.9rem;color:var(--snow,#F2F5F8)}.ds-house{font-weight:700;text-decoration:none;color:inherit;margin-right:auto}.ds-ver{font-family:var(--mono);font-size:.75rem;color:var(--chalk,#C3D0DC)}.ds-mast nav{display:flex;gap:1.25rem}.ds-mast nav a{color:var(--snow,#F2F5F8);text-decoration:none}.ds-mast a:hover{text-decoration:underline}.ds-mast a:focus-visible{outline:2px solid var(--snow,#F2F5F8);outline-offset:3px}"
+    },
+    {
+      "name": "Posture Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Outlined mono tag naming a document's posture beside a framework name.",
+      "html": "<div class=\"ds-frame\"><b class=\"ds-who\">Anthropic</b><span class=\"ds-chip\">regulatory</span></div>",
+      "css": ".ds-frame{background:var(--w3,#0A1C30);padding:16px;color:var(--snow,#F2F5F8);font-family:var(--sans);}.ds-chip{display:inline-block;margin-left:.4rem;padding:.12rem .5rem;font:500 .76rem/1.5 var(--mono);border:1px solid var(--chalk-2,#9FB2C4);border-radius:2px;color:var(--chalk,#C3D0DC)}"
+    },
+    {
+      "name": "Paper Reading Panel",
+      "kind": "card",
+      "refersTo": "paper-panel",
+      "description": "Light reading surface floating on the water; holds every quote and finding.",
+      "html": "<div class=\"ds-frame\"><div class=\"ds-paper\"><h3>Surface</h3><blockquote class=\"ds-q\">Chemical, biological, radiological, and nuclear (CBRN) threats.</blockquote><p class=\"ds-cite\">Framework, section 1 <span class=\"ds-num\">AMZ-FMSF-002</span></p></div></div>",
+      "css": ".ds-frame{background:var(--w1,#12304A);padding:24px}.ds-paper{background:var(--paper,#F1F5F8);color:var(--ink,#0A1626);border-radius:3px;padding:1.5rem 1.75rem;box-shadow:0 18px 40px -18px rgba(0,0,0,.55);font-family:var(--sans);}.ds-paper h3{font:700 1.2rem/1.25 var(--sans);margin:0 0 .75rem}.ds-q{margin:0;padding-left:1rem;border-left:2px solid var(--ink,#0A1626);font-size:1.02rem;max-width:35rem}.ds-cite{margin:.5rem 0 0;font-size:.82rem;color:var(--ink-3,#56677A)}.ds-num{font:500 .78rem var(--mono)}"
+    },
+    {
+      "name": "Section Opener",
+      "kind": "custom",
+      "description": "h2 with its mono depth label on a rule beneath it; no label above the heading.",
+      "html": "<div class=\"ds-z\"><h2 class=\"ds-h2\">What the Code of Practice asks about biology</h2><div class=\"ds-line\">Thermocline</div></div>",
+      "css": ".ds-z{background:var(--w2,#0E263D);padding:32px;color:var(--snow,#F2F5F8)}.ds-h2{margin:0;font:700 clamp(1.7rem,2.6vw,2.35rem)/1.12 var(--sans);letter-spacing:-.015em;max-width:30ch;text-wrap:balance}.ds-line{display:flex;align-items:center;gap:.9rem;margin-top:1rem;font:500 .78rem/1 var(--mono);color:var(--chalk,#C3D0DC)}.ds-line::before{content:'';flex:0 0 3rem;height:1px;background:currentColor}.ds-line::after{content:'';flex:1;height:1px;background:#2B4663}"
+    },
+    {
+      "name": "Depth Squares",
+      "kind": "custom",
+      "description": "One square per claim: surface hollow, mid-water half, deep filled.",
+      "html": "<div class=\"ds-g\"><span class=\"ds-d s\"></span> Surface <span class=\"ds-d m\"></span> Mid-water <span class=\"ds-d d\"></span> Deep</div>",
+      "css": ".ds-g{background:var(--w3,#0A1C30);padding:16px;display:flex;align-items:center;gap:.5rem;font:500 .78rem var(--mono);color:var(--chalk,#C3D0DC)}.ds-d{display:inline-block;width:9px;height:9px;border-radius:1px}.ds-d.s{border:1.5px solid #9FB2C4}.ds-d.m{border:1.5px solid #F2F5F8;background:linear-gradient(90deg,#F2F5F8 50%,transparent 50%)}.ds-d.d{background:#F2F5F8;box-shadow:0 0 0 2px rgba(242,245,248,.18)}"
+    },
+    {
+      "name": "Coverage Circles",
+      "kind": "custom",
+      "description": "Crosswalk judgments: addressed filled, partial half, not addressed open; always with a text label.",
+      "html": "<div class=\"ds-paper\"><span class=\"ds-mk full\"></span> Addressed <span class=\"ds-mk part\"></span> Partial <span class=\"ds-mk none\"></span> Not addressed</div>",
+      "css": ".ds-paper{background:var(--paper,#F1F5F8);color:var(--ink,#0A1626);padding:16px;display:flex;align-items:center;gap:.5rem;font:400 .88rem var(--sans)}.ds-mk{display:inline-block;width:15px;height:15px;border-radius:50%;border:2px solid #0A1626}.ds-mk.full{background:#0A1626}.ds-mk.part{background:linear-gradient(90deg,#0A1626 50%,transparent 50%)}.ds-mk.none{border-color:#5B6B7D}"
+    },
+    {
+      "name": "Dive-profile Stop",
+      "kind": "nav",
+      "description": "Rail table-of-contents stop: mono depth name over a plain subtitle; current stop filled with a halo.",
+      "html": "<ol class=\"ds-rail\"><li><a href=\"#\"><span class=\"st\">Surface</span><span class=\"sb\">The finding</span></a></li><li><a href=\"#\" aria-current=\"true\"><span class=\"st\">Thermocline</span><span class=\"sb\">What the Code asks</span></a></li></ol>",
+      "css": ".ds-rail{list-style:none;margin:0;padding:16px;background:var(--w5,#050E1B)}.ds-rail a{display:grid;grid-template-columns:1.1rem 1fr;column-gap:.75rem;padding:.55rem 0;text-decoration:none;color:var(--chalk,#C3D0DC);font-family:var(--sans);}.ds-rail a::before{content:'';grid-row:1/span 2;width:.75rem;height:.75rem;margin-top:.3rem;border-radius:50%;border:1px solid #9FB2C4;background:#050E1B;transition:background .3s,border-color .3s,box-shadow .3s}.ds-rail .st{font:500 .78rem/1.3 var(--mono);color:var(--snow,#F2F5F8)}.ds-rail .sb{font-size:.86rem;line-height:1.35}.ds-rail a:hover .sb{color:#F2F5F8;text-decoration:underline}.ds-rail a[aria-current=true]::before{background:#F2F5F8;border-color:#F2F5F8;box-shadow:0 0 0 4px rgba(242,245,248,.14)}.ds-rail a:focus-visible{outline:2px solid #F2F5F8;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Specificity Depth",
+    "overview": "**Creative North Star: \"Specificity Depth\"**\n\nThe page is a dive. Its frame is water that darkens section by section as the reader descends from the headline finding to the full crosswalk, then lightens again on the ascent through conclusions to the citation. Depth is the data's own metaphor: a claim that only says the word \"biological\" stays at the surface, a bare biological noun reaches mid-water, a claim that names an agent, benchmark or method goes deep. One cyan line, the thermocline, marks the EU Code of Practice baseline and nothing else.\n\nReading happens on paper. Every verbatim quote, finding and table sits on a light, cool paper panel floating in the water, so long text is read dark on light while the frame carries orientation, section names and summary counts in chalk on ink blue. Density is high but paced: each depth is explained in plain words before it is shown. Counts, claim IDs and depth labels are set in a monospace so every number reads as a checkable record.\n\nThe system rejects the think-tank data page: no navy callout boxes, no stat tiles, no single dense matrix at the top.",
+    "keyCharacteristics": [
+      "A six-step water ramp that deepens per section, then rises through the same steps on the way up.",
+      "Light paper panels for all reading; the dark frame is for orientation only.",
+      "Cyan used once, as the Code of Practice baseline.",
+      "Atkinson Hyperlegible Next for prose; Martian Mono for counts, claim IDs and depth labels.",
+      "Two mark vocabularies that never mix: squares for depth, circles for coverage judgments.",
+      "A left dive-profile rail as the table of contents, becoming a sideways depth bar on phones."
+    ],
+    "rules": [
+      {
+        "name": "The Thermocline Rule",
+        "body": "Cyan means the Code of Practice baseline and nothing else. If an element is not the Code, it is not cyan; the reader should be able to find the baseline anywhere on the page by colour alone, and never be misled by it.",
+        "section": "colors"
+      },
+      {
+        "name": "The Water Order Rule",
+        "body": "Section backgrounds follow the dive: water 0 to 5 on the descent, then 3, 2, 1 on the ascent. A new section takes the step its position in the story implies; it never jumps out of order or introduces a new hue.",
+        "section": "colors"
+      },
+      {
+        "name": "The Record Rule",
+        "body": "Any count, claim ID, section reference, version number or date is set in Martian Mono. Prose never carries a number in the sans when the number is the point.",
+        "section": "typography"
+      },
+      {
+        "name": "The Label Below Rule",
+        "body": "A section's depth label sits on a rule beneath its heading, not above it. Nothing is stacked over an h2.",
+        "section": "typography"
+      },
+      {
+        "name": "The Paper Floats Rule",
+        "body": "Only paper casts a shadow. Panels on the frame (gauge, code map, Seoul list) are outlined with Water Rule, never lifted.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** give every new section a water step that matches its place in the dive (descent 0 to 5, ascent 3, 2, 1).",
+      "**Do** put any text longer than a short lede on a paper panel, capped at 35rem.",
+      "**Do** set every count, claim ID, reference and date in Martian Mono 500.",
+      "**Do** use squares for depth and circles for coverage, each with a text equivalent so nothing depends on colour alone.",
+      "**Do** place the section depth label on a rule below the h2.",
+      "**Do** keep radii at 3px or less and lift only paper."
+    ],
+    "donts": [
+      "**Don't** use Thermocline Cyan for anything except the Code of Practice baseline.",
+      "**Don't** add small labels or kickers above headings.",
+      "**Don't** use stat tiles, navy callout boxes, or a dense matrix as the opening view.",
+      "**Don't** mix the mark vocabularies: no circles for depth, no squares for coverage.",
+      "**Don't** shadow frame panels or add hues outside the water, chalk, paper and ink families.",
+      "**Don't** use em dashes or en dashes in interface copy (verbatim source quotes keep their publishers' punctuation)."
+    ]
+  }
+}

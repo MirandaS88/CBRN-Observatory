@@ -52,6 +52,8 @@ Use the "Cite this repository" button on GitHub, or see [`CITATION.cff`](CITATIO
 
 - **1 November 2026.** Page rebuilt from dataset v0.7.8: Meta's v2.1 framework replaces v2, figures updated (69 bio-relevant claims in current frameworks), and the crosswalk columns are retitled as what the Code asks for and grouped "Across the framework" and "For biological risk".
 
+- **2 December 2026.** Page redesigned and rebuilt from dataset v0.7.8 as it stood on 2 December 2026. Figures change with coding since 1 November: 70 bio-relevant claims enter the hazard analysis (was 69), 55 carry no biology beyond the word itself (was 54), 30 name all four hazard domains as one undivided block (was 28) and 4 give a reason for treating biological hazard differently (was 3). Meta's framework now carries 16 bio-relevant claims (was 15). The crosswalk judgments are unchanged. The page now quotes every bio-relevant claim with its section locator, gives a citation dated to the build, and is generated from the master dataset by `data/build_data.py` and `data/build_page.py`.
+
 ## Corrections and contact
 
 Found an error in a coding or a quotation? Please open a [GitHub issue](https://github.com/MirandaS88/CBRN-Observatory/issues) with the framework, the section and what you think is wrong. For anything else: [LinkedIn](https://www.linkedin.com/in/miranda-smith-ab615a39/). ORCID: [0009-0001-5193-2516](https://orcid.org/0009-0001-5193-2516).

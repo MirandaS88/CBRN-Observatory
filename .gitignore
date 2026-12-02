@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+# Impeccable: per-machine and runtime files
+.impeccable/config.local.json
+.impeccable/hook.cache.json
+.impeccable/live/
+.impeccable/reference/
