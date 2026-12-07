@@ -443,7 +443,7 @@
       "kind": "chip",
       "refersTo": "chip",
       "description": "Outlined mono tag naming a document's posture beside a framework name.",
-      "html": "<div class=\"ds-frame\"><b class=\"ds-who\">Anthropic</b><span class=\"ds-chip\">regulatory</span></div>",
+      "html": "<div class=\"ds-frame\"><b class=\"ds-who\">Company A</b><span class=\"ds-chip\">regulatory</span></div>",
       "css": ".ds-frame{background:var(--w3,#0A1C30);padding:16px;color:var(--snow,#F2F5F8);font-family:var(--sans);}.ds-chip{display:inline-block;margin-left:.4rem;padding:.12rem .5rem;font:500 .76rem/1.5 var(--mono);border:1px solid var(--chalk-2,#9FB2C4);border-radius:2px;color:var(--chalk,#C3D0DC)}"
     },
     {

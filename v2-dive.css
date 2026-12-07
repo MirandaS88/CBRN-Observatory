@@ -1,0 +1,63 @@
+/* Dive style for the v2 pages: the water palette, Atkinson Hyperlegible Next and Martian Mono from the
+   current site (assets/styles.css). Loaded on top of v2.css when the page address ends in ?style=dive.
+   Content panels stay on paper so quotes and tables read as on the crosswalk dive page. */
+@font-face{font-family:"Atkinson Hyperlegible Next";font-style:normal;font-weight:200 800;font-display:swap;src:url("assets/fonts/atkinson-hyperlegible-next-latin.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible Next";font-style:normal;font-weight:200 800;font-display:swap;src:url("assets/fonts/atkinson-hyperlegible-next-latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+2020,U+20A0-20AB,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Martian Mono";font-style:normal;font-weight:100 800;font-display:swap;src:url("assets/fonts/martian-mono-latin.woff2") format("woff2")}
+:root{
+  --ink:#0A1626; --ink-2:#38485C; --muted:#56677A; --rule:#C5D1DB; --rule-2:#A9B9C7;
+  --paper:#F1F5F8; --wash:#E3EAF0; --bar:#0E263D;
+  --gold:#12304A; --gold-2:#173A57; --gold-chip:#9DE9F1; --gold-line:#23D6E6;
+  --cbrn:#E3EAF0; --cbrn-line:#C5D1DB;
+  --display:"Atkinson Hyperlegible Next",system-ui,sans-serif;
+  --sans:"Atkinson Hyperlegible Next",system-ui,sans-serif;
+  --mono:"Martian Mono",ui-monospace,Menlo,monospace;
+  --snow:#F2F5F8; --chalk:#C3D0DC;
+}
+html,body{background:linear-gradient(180deg,#1D4566 0%,#0F2840 38%,#081A2D 72%,#040B17 100%) fixed;color:var(--snow)}
+a{color:inherit}
+.top{background:#173A57;border-bottom:1px solid #2B4663}
+.brand b{font-size:24px;letter-spacing:-.02em}
+.nav a[aria-current="page"]{border-bottom-color:var(--gold-line)}
+.eyebrow{color:var(--gold-line);font-size:12.5px}
+.eyebrow .draft{color:var(--chalk)}
+h1{letter-spacing:-.03em;font-size:clamp(36px,4.6vw,60px);line-height:1.02;color:var(--snow)}
+.lede,.note,.count,.legend,.scrollhint,footer.foot{color:var(--chalk)}
+hr.rule{border-top-color:#2B4663}
+.field label{color:var(--snow)}
+.input,select{background:var(--paper);color:var(--ink);border-color:#3A5878}
+.tabs{border-bottom-color:#2B4663}
+.tabs button{color:var(--chalk)}
+.tabs button[aria-selected="true"]{color:var(--snow);border-bottom-color:var(--gold-line)}
+.legend .mark{border-color:var(--snow)}
+.legend .mark.full{background:var(--snow)}
+.legend .mark.part{background:linear-gradient(90deg,var(--snow) 50%,transparent 50%)}
+.legend .mark.na{border-color:var(--chalk)}.legend .mark.na::after{background:var(--chalk)}
+.legend svg circle,.legend svg path{stroke:var(--snow)}
+.check{color:var(--snow)}
+/* paper panels */
+.tbl,.panel,.grp,.picks,.cmp{background:var(--paper);color:var(--ink);border-color:#2B4663;border-radius:3px}
+.panel-bar{background:var(--bar);color:var(--snow)}
+.panel .state{background:var(--wash)}
+.quote{background:#fff;border-left-color:var(--gold-line)}
+thead th,thead th.first{background:var(--wash)}
+th.first,td.first,.cmp th.area{background:var(--paper)}
+thead tr.grp th,.grp > h2,.cmp tbody tr.g th{background:var(--gold);color:var(--snow)}
+thead tr.grp th.g2,.grp:nth-of-type(2) > h2,.cmp tbody tr.g.g2 th{background:var(--gold-2);color:var(--snow)}
+thead tr.grp th.blank{background:var(--wash)}
+tr.on td,tr.on td.first{background:#E8F7F9}
+td.c button:hover{background:var(--wash)}
+td.c button[aria-pressed="true"]{border-color:var(--ink);background:#fff}
+.hd .tip{background:#0A1C30}
+.chip.Bio,.name.Bio{border-color:#5FD3DF}
+.name[aria-pressed="true"]{outline-color:var(--ink)}
+.pick{background:#fff}
+.pick[aria-pressed="true"]{background:var(--ink);color:var(--snow)}
+.picks .k,.line .k{color:var(--muted)}
+.stylelink{color:var(--chalk)}
+.picks .check,.picks .count,.picks label{color:var(--ink)}
+.cmp,.cmp th,.cmp td{color:var(--ink)}
+.tag{font-size:10px;letter-spacing:-.02em}
+.view{background:var(--paper);border-color:#2B4663;border-top-color:var(--gold-line)}
+.home-h{color:var(--snow)}
+.legend .chip{color:var(--ink)}

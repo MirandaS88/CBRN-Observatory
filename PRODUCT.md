@@ -41,7 +41,7 @@ A claim-level, single-codebook reading of every published frontier AI safety fra
 
 ## Capabilities and Constraints
 
-- Corpus: twelve coded frameworks from ten companies (Amazon, Anthropic x2, Cohere, G42, Google DeepMind, Meta, Microsoft, NVIDIA, OpenAI x2, xAI). Samsung Electronics and NAVER are documented nulls (no CBRN content). Six AI Seoul Summit (2024) signatories that never published a framework are status records.
+- Corpus: twelve coded frameworks from ten companies. Two further companies are documented nulls (no CBRN content). Six AI Seoul Summit (2024) signatories that never published a framework are status records.
 - Layers are document types: Layer 1 frameworks (coded), Layer 2 system and model cards (pilot), Layer 3 informal statements (planned).
 - Published, publicly accessible documents only. They cannot demonstrate implementation; private reporting to the EU AI Office or evaluators is not visible.
 - Framework-wide infrastructure (security posture, incident response, legal machinery) is out of scope unless conditioned on a hazard- or capability-specific trigger.

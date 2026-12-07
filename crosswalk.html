@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EU Code crosswalk · Frontier AI-C(B)RN Commitments Observatory</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="v2.css">
+</head>
+<body data-page="crosswalk">
+<header class="top"><div class="top-in">
+  <a class="brand" href="index.html"><b>Frontier AI-C(B)RN</b><span>Commitments Observatory</span></a>
+  <nav class="nav" aria-label="Views">
+    <a href="practice.html">Good practices</a>
+    <a href="compare.html">Side by side</a>
+    <a href="all.html">All documents</a>
+    <a href="crosswalk.html" aria-current="page">EU Code crosswalk</a>
+    <a class="soon" href="#" aria-disabled="true">Method</a>
+  </nav>
+</div></header>
+<main class="wrap">
+<div class="eyebrow"><span>EU Code crosswalk</span><span class="draft">Draft for user testing · Company and model names hidden</span></div>
+<h1>What published frameworks say, measured against the EU Code of Practice</h1>
+<p class="lede">Each row is a company's published safety framework. Each column is a provision of the Safety and Security chapter of the EU General-Purpose AI Code of Practice. An assessment records what the document itself states. It is not a compliance finding and not a judgement about the company.</p>
+<hr class="rule">
+<div class="controls">
+  <div class="field"><label for="q">Find a document</label><div class="input"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="#45464B" stroke-width="1.8"/><path d="m13 13 5 5" stroke="#45464B" stroke-width="1.8" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="Company or document name" autocomplete="off"></div></div>
+  <div class="field"><label for="scope">Scope</label><select id="scope"><option value="all">All provisions</option><option value="bio">Biological risk only</option><option value="doc">Whole document only</option></select></div>
+  <span class="count" id="count" aria-live="polite"></span>
+</div>
+<div class="legend"><span class="it"><span class="mark full" aria-hidden="true"></span>Addressed</span><span class="it"><span class="mark part" aria-hidden="true"></span>Partly addressed</span><span class="it"><span class="mark" aria-hidden="true"></span>Not addressed</span><span class="it"><span class="mark na" aria-hidden="true"></span>No chemical or biological content</span></div>
+<p class="note">Select any assessment to see what the Code asks, what the framework says, and the reasoning behind it.</p>
+<div class="split"><div class="main"><div class="tbl" id="table"></div></div><aside class="panel" id="panel" aria-label="Selected assessment" aria-live="polite"></aside></div>
+<footer class="foot">Draft for user testing. Data: master dataset <span data-generated></span>; codebook v0.7.8; still under review. Values for decisions and checks on system cards are derived from the coded records and not yet reviewed. Every quote is copied from the coded record; select a cell for the document, section and record.</footer>
+</main>
+<script src="site_data.js"></script>
+<script src="v2.js"></script>
+</body>
+</html>
