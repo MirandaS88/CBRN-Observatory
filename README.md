@@ -6,20 +6,9 @@ The Observatory reads each company's published safety framework claim by claim a
 
 **Web version:** [mirandas88.github.io/CBRN-Observatory](https://mirandas88.github.io/CBRN-Observatory/)
 
-The web version is currently a draft for user testing. Company, model and framework names are hidden; the assessments and quotes are real.
-
-## What the crosswalk shows
-
-- 54 of 69 bio-relevant claims contain nothing about biology beyond the word itself.
-- 28 of 69 treat the four CBRN domains as one undivided block.
-- Nine of twelve frameworks set a biological capability threshold.
-- Ten of twelve commit to publishing evaluation results, in general terms; none commits to publishing what its biological assessments find. Only one framework requires outside evaluation, and no framework says whether evaluators can test the model with its safeguards removed.
-
-A depiction of addressed / partially addressed / not addressed on the crosswalk is a reading of what a published document says. It is not a compliance judgment nor a judgment about the company.
-
 ## Status
 
-Working dataset v0.7.8 (25 October 2026); current framework versions only (one company's updated framework replaced its earlier version in October 2026). The coded dataset, codebook and version history will be released here with a DOI at v0.8.0, the first frozen version. Numbers on the web page may change before then.
+Draft for user testing (December 2026). Company, model and framework names are hidden on the web version for this round, and the data is still under review. Current framework versions only. The coded dataset, codebook and version history will be released here with a DOI at v0.8.0, the first frozen version.
 
 ## What is in this repository
 
