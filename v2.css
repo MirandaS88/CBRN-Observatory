@@ -176,3 +176,11 @@ footer.foot{margin-top:40px;font-size:14.5px;color:var(--ink-2);max-width:900px;
 .view b{font-family:var(--display);font-size:24px;font-weight:700}
 .view span{font-size:15.5px;line-height:1.5;color:var(--ink-2)}
 .view:hover,.view:focus-visible{border-color:var(--ink)}
+
+/* 9 Dec: floating hover text, group descriptions, not-stated names, about link */
+.hd .tip{display:none !important}
+.ftip{position:fixed;display:none;width:290px;max-width:calc(100vw - 16px);z-index:200;background:var(--bar);color:#fff;font-size:14px;line-height:1.45;padding:12px 14px;box-shadow:0 8px 22px rgba(0,0,0,.25);pointer-events:none}
+.grp-text{margin:-4px 0 6px;padding:0 18px 10px;font-size:15px;color:var(--ink-2)}
+.cmp tr.g th .grp-text{display:block;padding:2px 0 0;margin:0;font-weight:400;font-size:14px}
+.name.NS{background:transparent;border:1px dashed var(--rule-2);color:var(--ink-2)}
+.hd.about{font-size:14px;text-decoration:underline dotted;text-underline-offset:3px;margin-top:14px}

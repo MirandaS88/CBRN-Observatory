@@ -24,6 +24,7 @@
     return n;
   }
   let SHORT = {}, FW = [], CARDS = [], XORDER = [], TAG = {};
+  const GROUP_TEXT = {"Assessing biological risk": "How the document tests whether a model could help someone cause biological harm.", "Decisions and checks": "What happens once a risk is found, who decides, and who checks the decision.", "Safeguards around deployment": "Protections once the model is in use: monitoring, access controls, security, and testing of safeguards."};
   const GROUPS = [['Assessing biological risk', ['A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7']], ['Decisions and checks', ['B1', 'B2', 'B3', 'B4']], ['Safeguards around deployment', ['C1', 'C2', 'C3a', 'C3b', 'C4', 'C5', 'C6']]];
   const LABEL_TEXT = { Bio: 'For biology specifically', CBRN: 'Only for CBRN as a block, or no risk named', Declined: 'Considered and declined, with a reason' };
   const NOQUOTE = 'Quote not yet linked in this draft.';
@@ -90,8 +91,8 @@
     const r = D.normative[doc]; const c = r.cells[id] || {}; const v = describe(id, c);
     const grp = GROUPS.find(g => g[1].includes(id))[0];
     panel(grp, r.company + ' · ' + docName(r.company, r.document), H[id].header, stateBox(v), [
-      sec('What we look for', el('p', { text: H[id].hover })),
       sec('What the document says', ...quotes(c.evidence, v.marked ? NOQUOTE : 'Nothing in this document addresses this area.')),
+      sec('What we look for', el('p', { text: H[id].hover })),
       links(r.source_url, el('a', { href: 'compare.html#' + encodeURIComponent(doc), text: 'Put this document side by side with others →' })),
     ]);
   }
@@ -198,7 +199,7 @@
     function draw() {
       const docs = view === 'F' ? FW : CARDS; const box = $('#areas'); box.replaceChildren();
       GROUPS.forEach(([gname, ids]) => {
-        const g = el('section', { class: 'grp' }, el('h2', { text: gname }));
+        const g = el('section', { class: 'grp' }, el('h2', { text: gname }), el('p', { class: 'grp-text', text: GROUP_TEXT[gname] }));
         ids.forEach(id => {
           const lines = []; let ns = '';
           if (id === 'B2') {
@@ -208,12 +209,14 @@
           } else if (id === 'B3') {
             const route = [], noex = []; docs.forEach(k => { const c = D.normative[k].cells.B3 || {}; if (c.mark === 'route') route.push(nameBtn(k, id, 'Plain', c.detail === 'can apply to a threshold' ? 'threshold' : '', 'route stated')); else if (c.mark === 'none') noex.push(nameBtn(k, id, 'Plain', '', 'no exceptions')); });
             if (route.length) lines.push(['Route stated', route]); if (noex.length) lines.push(['No exceptions', noex]);
-            const silent = docs.length - route.length - noex.length; ns = silent ? 'silent: ' + silent + ' of ' + docs.length : 'all ' + docs.length + ' say something';
+            const silent = docs.filter(k => !['route', 'none'].includes((D.normative[k].cells.B3 || {}).mark)).map(k => nameBtn(k, id, 'NS', '', 'nothing stated'));
+            if (silent.length) lines.push(['Not stated', silent]); ns = silent.length ? '' : 'all ' + docs.length + ' say something';
           } else {
             const by = { Bio: [], CBRN: [], Declined: [] }; let n = 0;
             docs.forEach(k => { const c = D.normative[k].cells[id] || {}; if (c.label) { by[c.label].push(nameBtn(k, id, c.label, c.detail || '', c.label)); n++; } });
             ['Bio', 'CBRN', 'Declined'].forEach(L => { if (by[L].length) lines.push([L, by[L]]); });
-            ns = docs.length - n ? 'not stated: ' + (docs.length - n) + ' of ' + docs.length : 'all ' + docs.length + ' address it';
+            const none = docs.filter(k => !(D.normative[k].cells[id] || {}).label).map(k => nameBtn(k, id, 'NS', '', 'not stated'));
+            if (none.length) lines.push(['Not stated', none]); ns = none.length ? '' : 'all ' + docs.length + ' address it';
           }
           g.append(el('div', { class: 'area' }, el('div', { class: 'area-top' }, hd(id, 'l'), el('span', { class: 'ns', text: ns })),
             lines.length ? lines.map(([k, items]) => el('div', { class: 'line' }, el('span', { class: 'k', text: k }), items)) : el('p', { class: 'muted', style: 'margin:0', text: 'No document addresses this area.' })));
@@ -253,7 +256,7 @@
         const rows = [];
         ids.forEach(id => { total++; const cells = chosen.map(k => cell(k, id)); if (hide.checked && !cells.some(c => c.has)) return; shown++;
           rows.push(el('tr', {}, el('th', { class: 'area', scope: 'row' }, hd(id, 'l')), cells.map(c => c.node))); });
-        if (rows.length) { tb.append(el('tr', { class: 'g' + (gi % 2 ? ' g2' : '') }, el('th', { colspan: chosen.length + 1, scope: 'colgroup', text: gname }))); rows.forEach(r => tb.append(r)); }
+        if (rows.length) { tb.append(el('tr', { class: 'g' + (gi % 2 ? ' g2' : '') }, el('th', { colspan: chosen.length + 1, scope: 'colgroup' }, gname, el('span', { class: 'grp-text', text: GROUP_TEXT[gname] })))); rows.forEach(r => tb.append(r)); }
       });
       t.append(tb); $('#cmp').replaceChildren(t);
       $('#count').textContent = 'Showing ' + shown + ' of ' + total + ' areas for ' + chosen.length + ' document' + (chosen.length > 1 ? 's' : '') + (chosen.length >= 4 ? ' (four is the most)' : '');
@@ -263,8 +266,23 @@
 
   function home() {
     const cos = new Set([...Object.values(D.normative).map(v => v.company), ...D.nulls.map(n => n.company)]);
-    $('#scope-line').textContent = 'Covers ' + (FW.length + D.nulls.length) + ' safety frameworks and ' + CARDS.length + ' system cards from ' + cos.size + ' companies.';
+    $('#about-tip').textContent = 'Covers ' + (FW.length + D.nulls.length) + ' safety frameworks and ' + CARDS.length + ' system cards from ' + cos.size + ' companies. Data: master dataset ' + D.dataset + ', codebook v0.7.8, still under review. Built by Dr Miranda Smith, Senior Fellow, Pivotal Research Fellowship, with mentorship from Dr Michael Mahar, Centre for Long-Term Resilience.';
   }
+
+  // Hover text sits in one floating box so table edges and scroll areas never cut it off.
+  const FT = el('div', { class: 'ftip', 'aria-hidden': 'true' }); document.body.append(FT);
+  function showTip(b) {
+    const t = b.querySelector('.tip'); if (!t) return;
+    FT.textContent = t.textContent; FT.style.display = 'block';
+    const r = b.getBoundingClientRect(), w = FT.offsetWidth, hgt = FT.offsetHeight;
+    let left = Math.max(8, Math.min(r.left + r.width / 2 - w / 2, innerWidth - w - 8)), topY = r.bottom + 8;
+    if (topY + hgt > innerHeight - 8) topY = Math.max(8, r.top - hgt - 8);
+    FT.style.left = left + 'px'; FT.style.top = topY + 'px';
+  }
+  const hideTip = () => { FT.style.display = 'none'; };
+  document.addEventListener('mouseover', e => { const b = e.target.closest('.hd'); if (b) showTip(b); else hideTip(); });
+  document.addEventListener('focusin', e => { const b = e.target.closest('.hd'); if (b) showTip(b); else hideTip(); });
+  document.addEventListener('focusout', hideTip); addEventListener('scroll', hideTip, true);
 
   const top = $('.top-in');
   if (top) top.append(el('a', { class: 'stylelink', href: (location.pathname.split('/').pop() || 'index.html') + (STYLE ? '' : '?theme=dark') + location.hash,

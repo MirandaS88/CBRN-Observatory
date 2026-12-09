@@ -61,3 +61,5 @@ td.c button[aria-pressed="true"]{border-color:var(--ink);background:#fff}
 .view{background:var(--paper);border-color:#2B4663;border-top-color:var(--gold-line)}
 .home-h{color:var(--snow)}
 .legend .chip{color:var(--ink)}
+.grp-text{color:var(--ink-2)}
+.hd.about{color:var(--chalk)}
