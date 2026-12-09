@@ -52,9 +52,21 @@
     p.append(inner);
   }
   function sec(head, ...nodes) { return el('div', { class: 'sec' }, el('h3', { text: head }), ...nodes); }
-  function quotes(list, emptyText) {
+  function copyText(t, btn) {
+    const done = () => { const o = btn.textContent; btn.textContent = 'Copied'; setTimeout(() => { btn.textContent = o; }, 1400); };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t).then(done, () => fallback());
+    else fallback();
+    function fallback() { const a = el('textarea', { style: 'position:fixed;opacity:0' }); a.value = t; document.body.append(a); a.select(); try { document.execCommand('copy'); done(); } catch (e) {} a.remove(); }
+  }
+  // who: [company, document] for the citation line
+  function quotes(list, emptyText, who) {
     if (!list || !list.length) return [el('p', { class: 'muted', text: emptyText })];
-    return list.map(e => el('blockquote', { class: 'quote' }, '“' + e.quote + '”', el('span', { class: 'loc', text: e.locator + (e.id ? ' (' + e.id + ')' : '') })));
+    return list.map(e => {
+      const src = who ? who[0] + ', ' + who[1] + (e.section ? ', ' + e.section : '') : e.locator;
+      const cite = '“' + e.quote + '”\n— ' + src + (e.accessed ? ', accessed ' + e.accessed : '') + (e.id ? ' (' + e.id + ')' : '');
+      const b = el('button', { type: 'button', class: 'copy', text: 'Copy quote + citation' }); b.addEventListener('click', () => copyText(cite, b));
+      return el('blockquote', { class: 'quote' }, '“' + e.quote + '”', el('span', { class: 'loc', text: e.locator + (e.id ? ' (' + e.id + ')' : '') }), b);
+    });
   }
   function links(url, extra) {
     const box = el('div', { class: 'sec links' });
@@ -91,7 +103,7 @@
     const r = D.normative[doc]; const c = r.cells[id] || {}; const v = describe(id, c);
     const grp = GROUPS.find(g => g[1].includes(id))[0];
     panel(grp, r.company + ' · ' + docName(r.company, r.document), H[id].header, stateBox(v), [
-      sec('What the document says', ...quotes(c.evidence, v.marked ? NOQUOTE : 'Nothing in this document addresses this area.')),
+      sec('What the document says', ...quotes(c.evidence, v.marked ? NOQUOTE : 'Nothing in this document addresses this area.', [r.company, docName(r.company, r.document)])),
       sec('What we look for', el('p', { text: H[id].hover })),
       links(r.source_url, el('a', { href: 'compare.html#' + encodeURIComponent(doc), text: 'Put this document side by side with others →' })),
     ]);
@@ -114,7 +126,7 @@
         const has = Object.keys(nm).filter(k => it[k] === 'yes').map(k => nm[k]), lacks = Object.keys(nm).filter(k => it[k] !== 'yes').map(k => nm[k]);
         why.unshift(el('p', { text: (has.length ? 'States ' + has.join(', ') + '.' : 'States none of the four.') + (lacks.length ? ' Missing: ' + lacks.join(', ') + '.' : '') })); }
       const says = key === 'm13' ? [el('p', { text: x ? 'Version: ' + x.m13_version + '. Date: ' + x.m13_date + '.' : '' })]
-        : quotes(x ? x[key] : [], v === 'na' ? 'This framework has no chemical or biological content, so it is recorded as a documented absence rather than scored.' : v === 'none' ? 'No passage in the document meets this provision.' : NOQUOTE);
+        : quotes(x ? x[key] : [], v === 'na' ? 'This framework has no chemical or biological content, so it is recorded as a documented absence rather than scored.' : v === 'none' ? 'No passage in the document meets this provision.' : NOQUOTE, [row.company, row.framework]);
       panel(p.short, row.company + ' · ' + docName(row.company, row.framework), p.title, st, [
         sec('What the Code asks', el('p', { text: p.ask }), el('p', { class: 'muted', text: p.code + '. Scope: ' + p.scope.toLowerCase() + '.' })),
         sec('What the framework says', ...says),
@@ -243,9 +255,18 @@
       if (!v.marked) return { has: false, node: el('td', { class: 'ns', text: 'Not stated' }) };
       const head = v.kind === 'chip' ? el('span', { class: 'chip ' + v.label, text: v.label }) : v.kind === 'route' ? el('span', { class: 'chip Plain', text: 'Route stated' }) : v.kind === 'none' ? el('span', { class: 'chip Plain', text: 'No exceptions' }) : el('span', { class: 'chip Plain', text: 'Roles named' });
       const sub = v.kind === 'text' ? c.text : v.sub; const e = (c.evidence || [])[0];
-      let qt = e ? e.quote : ''; if (qt.length > 260) qt = qt.slice(0, 260).replace(/\s+\S*$/, '') + ' …';
+      let qt = e ? e.quote : ''; const cut = qt.length > 260; if (cut) qt = qt.slice(0, 260).replace(/\s+\S*$/, '') + ' …';
+      let qn = null;
+      if (e) {
+        const txt = el('span', { text: '“' + qt + '”' });
+        const more = cut ? el('button', { type: 'button', class: 'more', text: 'Show full quote' }) : null;
+        if (more) more.addEventListener('click', () => { const open = more.textContent === 'Show less'; txt.textContent = '“' + (open ? qt : e.quote) + '”'; more.textContent = open ? 'Show full quote' : 'Show less'; });
+        const r = D.normative[k]; const who = [r.company, docName(r.company, r.document)];
+        const cb = quotes([e], '', who)[0].querySelector('.copy');
+        qn = el('p', { class: 'q' }, txt, more, el('span', { class: 'loc', text: e.locator }), cb);
+      }
       return { has: true, node: el('td', {}, el('div', {}, head, sub ? el('span', { class: 'detail', text: sub }) : null),
-        e ? el('p', { class: 'q' }, '“' + qt + '”', el('span', { class: 'loc', text: e.locator })) : el('p', { class: 'q muted', text: NOQUOTE })) };
+        qn || el('p', { class: 'q muted', text: NOQUOTE })) };
     }
     function draw() {
       if (!chosen.length) { $('#cmp').replaceChildren(el('p', { class: 'empty-state', text: 'Choose at least one document.' })); $('#count').textContent = ''; return; }
