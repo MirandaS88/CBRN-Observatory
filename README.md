@@ -49,6 +49,8 @@ Use the "Cite this repository" button on GitHub, or see [`CITATION.cff`](CITATIO
 
 - **7 December 2026.** The web version is replaced by a draft for user testing, with company, model and framework names hidden. It adds a landing page and views of identified good practice on biological risk alongside the EU Code crosswalk. The previous named page and its data file are taken off the site until testing ends.
 
+- **18 December 2026.** Corrections after user-testing feedback. (1) "Commits to an action when a threshold is crossed" showed "Bio" for three frameworks whose thresholds cover CBRN as a block; the site build counted CBRN-block claims as biology-specific. They now show "CBRN", matching the coded data. (2) One framework's "Reports incidents to authorities" assessment rested on a table of safeguards that could be used, not a commitment; it is now "Not stated". (3) "Says whether a threshold can be set aside" is retitled "Says whether commitments can be relaxed or set aside", since the routes recorded include lowering safeguards as well as setting thresholds aside. (4) "Says who decides and who reviews" is under review: for some documents the site picked up the wrong passages. No other coded record changed.
+
 ## Corrections and contact
 
 Found an error in a coding or a quotation? Please open a [GitHub issue](https://github.com/MirandaS88/CBRN-Observatory/issues) with the framework, the section and what you think is wrong. For anything else: [LinkedIn](https://www.linkedin.com/in/miranda-smith-ab615a39/). ORCID: [0009-0001-5193-2516](https://orcid.org/0009-0001-5193-2516).
